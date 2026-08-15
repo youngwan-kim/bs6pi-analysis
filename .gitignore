@@ -1,0 +1,17 @@
+*.root
+*.npz
+ntuples/
+plots/
+logs/
+condor/
+*.log
+*.out
+*.err
+
+# python
+__pycache__/
+*.pyc
+
+# editors
+*.swp
+.DS_Store
