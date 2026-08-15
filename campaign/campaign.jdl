@@ -1,0 +1,16 @@
+universe                = vanilla
+executable              = $(REPO)/campaign/runCampaignJob.sh
+arguments               = $(IDX) $(LFN) $(OUTDIR)
+should_transfer_files   = NO
+getenv                  = False
+x509userproxy           = /tmp/x509up_u41157
+max_materialize         = 20
+max_retries             = 5
+
+request_cpus            = 1
+request_memory          = 6144
+request_disk            = 20000000
+output                  = $(LOGDIR)/job_$(IDX).out
+error                   = $(LOGDIR)/job_$(IDX).err
+log                     = $(LOGDIR)/job_$(IDX).log
+queue IDX,LFN from $(JOBLIST)
